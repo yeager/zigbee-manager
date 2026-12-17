@@ -1,0 +1,12 @@
+{
+  "name": "zigbee-manager",
+  "version": "0.1.5",
+  "module": "zigbee_manager",
+  "python_path": "src",
+  "entry": "zigbee_manager.main:main",
+  "icon": "io.github.yeager.ZigbeeManager",
+  "description": "Zigbee device management via Zigbee2MQTT",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi, python3-paho-mqtt, python3-requests",
+  "rpm_depends": "gtk4, libadwaita, python3 >= 3.10, python3-gobject, python3-paho-mqtt, python3-requests",
+  "license": "GPL-3.0-or-later"
+}
