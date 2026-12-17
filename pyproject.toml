@@ -9,3 +9,7 @@ dependencies = ["PyGObject>=3.42", "requests>=2.28"]
 [build-system]
 requires = ["setuptools>=61.0"]
 build-backend = "setuptools.backends._legacy:_Backend"
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/io.github.yeager.ZigbeeManager.svg", "data/icons/se.danielnylander.zigbee-manager.svg", "data/icons/zigbee-manager.svg"]
+"share/applications" = ["data/se.danielnylander.zigbee-manager.desktop", "data/io.github.yeager.ZigbeeManager.desktop"]
